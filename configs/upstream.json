@@ -1,0 +1,32 @@
+{
+  "ACANet": {
+    "repository": "https://github.com/shenwanxiang/ACANet",
+    "revision": "4c43e6024345d0ec4d40fdc88ad57224c898b6da",
+    "files": {
+      "LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "clsar/main.py": "d623f442d8b1dd4d0f30ac5da0dba3a8a477354acc32340eda5d80fbb21e01ac",
+      "clsar/__init__.py": "55dac2e72496c5a3345c7e128a17a25f44752fa4e191d53aa4cc8c66a7e8a862",
+      "clsar/dataset/data.py": "9ed8928c591e218523166b8ff0e488dc14230123121069b7767ff13df73e0499",
+      "clsar/dataset/__init__.py": "4685a6eb9a854d4f66bebef09b557855601272d02587802b8a4dfa625366e063",
+      "clsar/feature/featurizer.py": "805892ece4b6ffe79b385fe67482f621ed81738774dc9ec37bbc210c1ee68037",
+      "clsar/feature/__init__.py": "4e73c45b02e3af5b9caef6dd89a9b594fd6151f18f70e165e48cb0f8fbc1bc63",
+      "clsar/model/loss.py": "ad7e1722383fb85693bfd821b0c5f32827f4cb2867c591865569c445c640df37",
+      "clsar/model/model.py": "f27f186a3bfe3b7c64303fcfcc0032aea6f0dc08edcd7e2ff71eabd6f99050fc",
+      "clsar/model/saver.py": "a0edd7738b35cfe38f7f4bf2978989c68ad22aba6c8fb4f7477b78d0a25527e4",
+      "clsar/model/train.py": "07a7451cd6391b9e6c5d4d94b501ff55f6ee23b666da41cb9c0fc478d84ec7a6",
+      "clsar/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "clsar/utils/plot.py": "2c316b938c67718959237ce0fc6c5947123d46eb69c699f7c467ee344972bf24"
+    }
+  },
+  "GraphCliff": {
+    "repository": "https://github.com/dmis-lab/GraphCliff",
+    "revision": "d18857db0303346c0be715a56febf71da1768592",
+    "files": {
+      "cliffs.py": "6470f9d9ba3ce2ef7dc16ef76d307ec9818e12da724c9ca6b8859383aeda30a7",
+      "dataset.py": "1bc32a95b516dd5d7648c2a8127f36a67302da3ee60b26c60bf296c01a35ea60",
+      "dataset_utils.py": "7811462425d9c0c44e4ef3ba007a8043960121da42c24745156755b537179226",
+      "LICENSE": "b033ad237d8deac41324104223985782232530c7feb3cb16bf80a38436a71da2",
+      "model.py": "20d90ec7602e63bd20a063ac6db94faf3194d1c12c4c96902d927b08d634cb52"
+    }
+  }
+}

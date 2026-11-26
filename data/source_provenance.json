@@ -1,0 +1,28 @@
+{
+  "moleculeace": {
+    "repository": "https://github.com/dmis-lab/GraphCliff",
+    "revision": "d18857db0303346c0be715a56febf71da1768592",
+    "files": {
+      "CHEMBL214_Ki": "6d412099986b7b9769d878a6fd9a6cf137f257455a87610a4f35b00daa86758f",
+      "CHEMBL233_Ki": "1bcbc97887a9dbffd51088fd3a77bd66b65ff9d050046a4dfc0003bae85b5670",
+      "CHEMBL239_EC50": "bbba9d4fdbd8cda84eb66a4fdc07af989454ff85a9f182a86d14fa94543cae41",
+      "CHEMBL264_Ki": "4c70fb8a6292a07ab4d65c805d967ac14a38b730bc9422ac0f133af33d899bcb",
+      "CHEMBL235_EC50": "48f9eae7eea5e1241fbd2bb8d936a323a93562275c4d4de746d644d76dadb66e",
+      "CHEMBL262_Ki": "8b6df9f67a87855d4fda89d1bd977cf2f3b71327387d2e0ba6c8673640fb94dd"
+    }
+  },
+  "bindingdb": {
+    "source_file": "BindingDB_BindingDB_Articles.tsv",
+    "source_sha256": "262267ca78f4f9bcf567bd23d43571c22ccfbab19f674f7835955eca2d686c00",
+    "target_ids": [
+      "P00742",
+      "P00734"
+    ],
+    "split": "article-grouped temporal test; article-hash validation; earliest-split molecule assignment",
+    "test_labels_status": "released for scoring; excluded from training and prediction inputs",
+    "label_sha256": {
+      "P00742": "4490d214eadafa6209d098be0c6333c5cfba095bb78598fb02f4244a75891fa7",
+      "P00734": "4f26a5a5832a611702667411398fa0bc4af9f38584876f2fcbaaf2720ee49668"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+-r requirements-evaluation.txt
+torch==2.13.0
+torch-geometric==2.7.0
+rdkit==2026.3.5
+scikit-learn==1.7.2
+joblib
+tqdm

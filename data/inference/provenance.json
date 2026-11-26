@@ -1,0 +1,86 @@
+{
+  "data/inference/acanet/CHEMBL214_Ki.csv.gz": {
+    "rows": 2261,
+    "uncompressed_sha256": "a884f2cbb7d9cc327209211e59288ea51fb4caa401ec8363058437962d2318d8",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL214_Ki.csv.gz": {
+    "rows": 2263,
+    "uncompressed_sha256": "9f0edf63f9b30e946cd6b02c4791cbc4f02a9b6e4aa2e59ee55fe0c39a6aaae3",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/CHEMBL233_Ki.csv.gz": {
+    "rows": 2242,
+    "uncompressed_sha256": "c880367f09d533a7321f8c9e5de66871432ae9ef2cfbebb86e4eab2e57bd5c6a",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL233_Ki.csv.gz": {
+    "rows": 2242,
+    "uncompressed_sha256": "e329e6ecb87a1f497ef7357644be46665642e6a6b1cc491fce4aef1193002576",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/CHEMBL239_EC50.csv.gz": {
+    "rows": 929,
+    "uncompressed_sha256": "acd4b6cb0ff44831855fc514286b28ceb48474cb22726906224522977b1f4351",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL239_EC50.csv.gz": {
+    "rows": 929,
+    "uncompressed_sha256": "9ac42f04a75503ba437990ee441d06bac2d52e616cb266688c8e05877d3b51e3",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/CHEMBL264_Ki.csv.gz": {
+    "rows": 1978,
+    "uncompressed_sha256": "e55638b4013c50958c35c2a014ab79b081825f45c21e46541633342b8f959180",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL264_Ki.csv.gz": {
+    "rows": 1978,
+    "uncompressed_sha256": "044b4a56ed4733b91b6b953c357c72c0ebf34cbf098f01794e5964c87f0f6a1f",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/CHEMBL235_EC50.csv.gz": {
+    "rows": 1504,
+    "uncompressed_sha256": "8f7419f7d0f53fedae94b0c82e7fd307b428e6272f69482e99cea3afef08c6f3",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL235_EC50.csv.gz": {
+    "rows": 1504,
+    "uncompressed_sha256": "ac758da51549aa18c7c4ba8195ab46b60a76ddcfb1dcafe95266ff12b03d95ed",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/CHEMBL262_Ki.csv.gz": {
+    "rows": 1127,
+    "uncompressed_sha256": "d4b238574337123d23cffd7426cb406f451fc20158a01bbf73638b2af7c0c18f",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/graphcliff/CHEMBL262_Ki.csv.gz": {
+    "rows": 1127,
+    "uncompressed_sha256": "c5f1615aac4298758074f1646123a8bd7ac2c3535853d2657d7aa304618ca1d9",
+    "origin": "frozen prepared input; archived prediction indices verified",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/BINDINGDB_P00742_Ki.csv.gz": {
+    "rows": 1563,
+    "uncompressed_sha256": "544030a1f39a205bdcd93ece49e95121774df55bf24a57cd767f309a00343b9b",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  },
+  "data/inference/acanet/BINDINGDB_P00734_Ki.csv.gz": {
+    "rows": 731,
+    "uncompressed_sha256": "e0941e5647436a2780cbf655959fcb0af758bc72ceb2ceb5444f3f90fa930fc4",
+    "origin": "archived per-form prediction input SMILES",
+    "contains_activity_labels": false
+  }
+}

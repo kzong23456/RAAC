@@ -1,0 +1,48 @@
+{
+  "targets": [
+    "CHEMBL214_Ki",
+    "CHEMBL233_Ki",
+    "CHEMBL239_EC50",
+    "CHEMBL264_Ki",
+    "CHEMBL235_EC50",
+    "CHEMBL262_Ki"
+  ],
+  "external_endpoints": [
+    "BINDINGDB_P00742_Ki",
+    "BINDINGDB_P00734_Ki"
+  ],
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "training_form_cap": 3,
+  "evaluation_form_cap": 8,
+  "acanet_epochs": 100,
+  "canonical_convergence_epochs": 800,
+  "canonical_convergence_targets": [
+    "CHEMBL214_Ki",
+    "CHEMBL233_Ki",
+    "CHEMBL239_EC50"
+  ],
+  "model_selection": "minimum canonical validation RMSE",
+  "cliff_pair_similarity": 0.9,
+  "cliff_pair_activity_gap_strictly_greater_than": 1.0,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261123,
+  "graphcliff": {
+    "epochs": 100,
+    "patience": 15,
+    "min_delta": 0.0001,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "warmup_epochs": 10,
+    "min_lr": 1e-06,
+    "adamw_betas": [
+      0.9,
+      0.95
+    ]
+  }
+}

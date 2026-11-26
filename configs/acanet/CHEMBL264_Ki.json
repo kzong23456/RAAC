@@ -1,0 +1,13 @@
+{
+  "training": {
+    "batch_size": 128,
+    "lr": 0.0001
+  },
+  "loss": {
+    "alpha": 0.1,
+    "cliff_lower": 0.66,
+    "cliff_upper": 1.0,
+    "squared": false,
+    "p": 2.0
+  }
+}

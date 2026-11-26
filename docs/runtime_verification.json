@@ -1,0 +1,28 @@
+{
+  "device": "cpu",
+  "threads": 2,
+  "single_task": true,
+  "checks": {
+    "acanet": {
+      "wrong_device_refused": true,
+      "timeout_terminated": true,
+      "atomic_failure_checkpoint": true,
+      "resume_equals_continuous": true,
+      "prediction_failure_resume_equals_continuous": true,
+      "epochs": 2,
+      "train_molecules": 24,
+      "validation_molecules": 8
+    },
+    "graphcliff": {
+      "wrong_device_refused": true,
+      "timeout_terminated": true,
+      "atomic_failure_checkpoint": true,
+      "resume_equals_continuous": true,
+      "prediction_failure_resume_equals_continuous": true,
+      "epochs": 2,
+      "train_molecules": 24,
+      "validation_molecules": 8
+    }
+  },
+  "passed": true
+}
