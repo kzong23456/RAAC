@@ -1,0 +1,126 @@
+{
+  "benchmark": {
+    "both_lower": 30,
+    "canonical": {
+      "ra": 0.7018229435341551,
+      "reduction": 0.9645620863834151,
+      "repeat": 0.7086583937219709,
+      "seeds": 20,
+      "targets": 4
+    },
+    "cliff_canonical": {
+      "ra": 0.7792558267254135,
+      "reduction": 1.8308774106862575,
+      "repeat": 0.7937891326434651,
+      "seeds": 19,
+      "targets": 6
+    },
+    "cliff_worst": {
+      "ra": 0.8150147140884886,
+      "reduction": 15.203769349314872,
+      "repeat": 0.9611449799530724,
+      "seeds": 30,
+      "targets": 6
+    },
+    "different_epochs": 29,
+    "sd": {
+      "ra": 0.03133588333668557,
+      "reduction": 65.34811199060526,
+      "repeat": 0.09043052236631337,
+      "seeds": 30,
+      "targets": 6
+    },
+    "worst": {
+      "ra": 0.7383790345828478,
+      "reduction": 12.530837676710822,
+      "repeat": 0.8441592613563307,
+      "seeds": 30,
+      "targets": 6
+    }
+  },
+  "external": {
+    "both_lower": 9,
+    "different_epochs": 10,
+    "opposing_errors": {
+      "BINDINGDB_P00734_Ki": {
+        "cliff": 175,
+        "opposite": 31
+      },
+      "BINDINGDB_P00742_Ki": {
+        "cliff": 655,
+        "opposite": 115
+      }
+    }
+  },
+  "graph_counts": {
+    "cliff": 653,
+    "graphs": 7198,
+    "multi": 1777,
+    "records": 2862,
+    "strings": 10041
+  },
+  "multiple_graphs": {
+    "canonical": {
+      "ra": 0.6956026495439299,
+      "reduction": 1.0021823830681171,
+      "repeat": 0.702644428219152,
+      "seeds": 18,
+      "targets": 4
+    },
+    "cliff_canonical": {
+      "ra": 0.7757720983506459,
+      "reduction": 1.5593814549807732,
+      "repeat": 0.7880609750495086,
+      "seeds": 15,
+      "targets": 4
+    },
+    "cliff_worst": {
+      "ra": 0.8252228466397192,
+      "reduction": 18.227518700768467,
+      "repeat": 1.0091693850159276,
+      "seeds": 30,
+      "targets": 6
+    },
+    "sd": {
+      "ra": 0.045387051505134196,
+      "reduction": 65.4267299859663,
+      "repeat": 0.13127786722722803,
+      "seeds": 30,
+      "targets": 6
+    },
+    "worst": {
+      "ra": 0.7463092495225571,
+      "reduction": 15.748693217211944,
+      "repeat": 0.8858132627505105,
+      "seeds": 30,
+      "targets": 6
+    }
+  },
+  "reversals": {
+    "joint": 1078,
+    "joint_A": 21,
+    "joint_R": 89,
+    "n": 1390,
+    "transitions": {
+      "correct": {
+        "correct": 986,
+        "incorrect": 26,
+        "reversal": 6
+      },
+      "incorrect": {
+        "correct": 43,
+        "incorrect": 183,
+        "reversal": 3
+      },
+      "reversal": {
+        "correct": 81,
+        "incorrect": 28,
+        "reversal": 34
+      }
+    }
+  },
+  "spearman": [
+    0.942857142857143,
+    0.8999999999999998
+  ]
+}

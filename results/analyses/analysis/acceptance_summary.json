@@ -1,0 +1,32 @@
+{
+  "group_1_equal_budget": {
+    "worst_form_target_wins": 6,
+    "cliff_worst_form_target_wins": 6,
+    "targets": 6,
+    "pass": true
+  },
+  "group_2_strong_baselines": {
+    "graphcliff_complete": true,
+    "strict_invariant_base_complete": true,
+    "strict_invariant_aug_complete": true,
+    "resonance_worst_form_wins_vs_graphcliff": 6,
+    "resonance_tta_wins_vs_strict_aug": 5,
+    "pass_completeness": true
+  },
+  "group_3_cliff_mechanism": {
+    "pair_delta_target_wins": 5,
+    "pair_ranking_target_wins": 3,
+    "pair_ranking_mean_improvement": 0.00557214780390013,
+    "no_systematic_pair_degradation": true
+  },
+  "group_4_external": {
+    "external_worst_form_target_wins": 2,
+    "external_targets": 2,
+    "pass": true
+  },
+  "group_5_2x2": {
+    "complete": true,
+    "targets": 6,
+    "seeds": 5
+  }
+}

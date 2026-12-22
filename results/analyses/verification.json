@@ -1,0 +1,23 @@
+{
+  "runs": 225,
+  "max_abs_difference": 4.440892098500626e-16,
+  "tolerance": 1e-10,
+  "metric_max_differences": {
+    "molecules": 0.0,
+    "cliff_molecules": 0.0,
+    "cliff_pairs": 0.0,
+    "RMSE_canonical": 4.440892098500626e-16,
+    "RMSE_TTA": 2.220446049250313e-16,
+    "RMSE_worst_form": 4.440892098500626e-16,
+    "RMSE_cliff_canonical": 4.440892098500626e-16,
+    "RMSE_cliff_TTA": 4.440892098500626e-16,
+    "RMSE_cliff_worst_form": 4.440892098500626e-16,
+    "orbit_SD": 9.71445146547012e-17,
+    "pair_delta_RMSE_canonical": 2.220446049250313e-16,
+    "pair_ranking_accuracy_canonical": 1.1102230246251565e-16,
+    "pair_delta_RMSE_TTA": 2.220446049250313e-16,
+    "pair_ranking_accuracy_TTA": 1.1102230246251565e-16
+  },
+  "all_inputs_hash_verified": true,
+  "passed": true
+}

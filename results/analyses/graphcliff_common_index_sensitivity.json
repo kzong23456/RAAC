@@ -1,0 +1,98 @@
+{
+  "scope": "Shared row_index/form_index sensitivity; GraphCliff prediction CSVs do not store SMILES, so exact serialization equality is not proved. The calculation uses original predictions.",
+  "differences": [
+    {
+      "dataset": "CHEMBL214_Ki",
+      "seed": 11,
+      "acanet_rows": 2261,
+      "graphcliff_rows": 2263,
+      "graphcliff_extra_indices": [
+        [
+          2202,
+          4
+        ],
+        [
+          3131,
+          3
+        ]
+      ],
+      "graphcliff_missing_indices": []
+    },
+    {
+      "dataset": "CHEMBL214_Ki",
+      "seed": 23,
+      "acanet_rows": 2261,
+      "graphcliff_rows": 2263,
+      "graphcliff_extra_indices": [
+        [
+          2202,
+          4
+        ],
+        [
+          3131,
+          3
+        ]
+      ],
+      "graphcliff_missing_indices": []
+    },
+    {
+      "dataset": "CHEMBL214_Ki",
+      "seed": 37,
+      "acanet_rows": 2261,
+      "graphcliff_rows": 2263,
+      "graphcliff_extra_indices": [
+        [
+          2202,
+          4
+        ],
+        [
+          3131,
+          3
+        ]
+      ],
+      "graphcliff_missing_indices": []
+    },
+    {
+      "dataset": "CHEMBL214_Ki",
+      "seed": 53,
+      "acanet_rows": 2261,
+      "graphcliff_rows": 2263,
+      "graphcliff_extra_indices": [
+        [
+          2202,
+          4
+        ],
+        [
+          3131,
+          3
+        ]
+      ],
+      "graphcliff_missing_indices": []
+    },
+    {
+      "dataset": "CHEMBL214_Ki",
+      "seed": 71,
+      "acanet_rows": 2261,
+      "graphcliff_rows": 2263,
+      "graphcliff_extra_indices": [
+        [
+          2202,
+          4
+        ],
+        [
+          3131,
+          3
+        ]
+      ],
+      "graphcliff_missing_indices": []
+    }
+  ],
+  "RA_target_wins_after_index_restriction": {
+    "RMSE_worst_form": 6,
+    "RMSE_cliff_worst_form": 6
+  },
+  "worst_form_macro_original": 0.8276573200720555,
+  "worst_form_macro_restricted": 0.8276336905758207,
+  "cliff_worst_form_macro_original": 0.9257755358603291,
+  "cliff_worst_form_macro_restricted": 0.9257755358570334
+}

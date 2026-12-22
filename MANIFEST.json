@@ -10,6 +10,21 @@
     "sha256": "a2e124cce8e520636d15447280ae85757520783bf8d573844dc50ad2b25f3313"
   },
   {
+    "path": "LICENSE",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "README.md",
+    "bytes": 7840,
+    "sha256": "7b05376f35316074719263b3cb06763b7ba8e45cba4951e15022fea9d827a614"
+  },
+  {
+    "path": "THIRD_PARTY.md",
+    "bytes": 1613,
+    "sha256": "6bd3291af09dc94ec27363623bf8eab27c7656afe48e0c6a208e9143023c6ff3"
+  },
+  {
     "path": "configs/acanet/CHEMBL214_Ki.json",
     "bytes": 183,
     "sha256": "44c1e02c4f3651a9394010c4070113d471b2a5e39ecca97402f3125b7e22ed37"
@@ -53,6 +68,11 @@
     "path": "configs/upstream.json",
     "bytes": 2039,
     "sha256": "25420d9106d03674e6fc548ca4abd0281cd9f48079e187e1c84fcecc94a4003f"
+  },
+  {
+    "path": "data/chemical_cases.json",
+    "bytes": 1771,
+    "sha256": "cc9c22baef621191eb7a92fd770e2004af02c9081fa2c6ccf90256d5de6529c8"
   },
   {
     "path": "data/evaluation/molecule_predictions.csv.gz",
@@ -860,16 +880,6 @@
     "sha256": "b68abdd21b0e534b183a8080912c9ad0061f8ea9171a67d96c1ed4041f54a414"
   },
   {
-    "path": "data/sources/bindingdb/bindingdb_train_only_endpoint_selection.csv.gz",
-    "bytes": 170,
-    "sha256": "a99521c58bd24aa603980d0c16183fc041c5dc4dae818c5f6c6bd3a2376e7c46"
-  },
-  {
-    "path": "data/sources/bindingdb/candidate_targets.csv.gz",
-    "bytes": 404,
-    "sha256": "c392ba4c5e5c11a0ba7418c9f2036eb80743c3e03c404326d71d71cec791419c"
-  },
-  {
     "path": "data/sources/bindingdb/P00734/test_labels.csv.gz",
     "bytes": 1483,
     "sha256": "9fd0b84eaf3fba4eb6630a3a65208003c5cbe9e8572d0404e3ef2488ce37658c"
@@ -910,6 +920,16 @@
     "sha256": "5f6ebb0148de8ccdbfab030c55618c475278a04528d9f58fb82010dc727a2791"
   },
   {
+    "path": "data/sources/bindingdb/bindingdb_train_only_endpoint_selection.csv.gz",
+    "bytes": 170,
+    "sha256": "a99521c58bd24aa603980d0c16183fc041c5dc4dae818c5f6c6bd3a2376e7c46"
+  },
+  {
+    "path": "data/sources/bindingdb/candidate_targets.csv.gz",
+    "bytes": 404,
+    "sha256": "c392ba4c5e5c11a0ba7418c9f2036eb80743c3e03c404326d71d71cec791419c"
+  },
+  {
     "path": "data/sources/moleculeace/CHEMBL214_Ki.csv.gz",
     "bytes": 81217,
     "sha256": "ae4c51e58902a6b1938a4fef6e5a99fd85b338335a088d27319ea21f95bcf16d"
@@ -945,24 +965,14 @@
     "sha256": "11cc1fa029ef4ab3b5ef5f1c7de6eb84b9bc98e8cf4d57182ff230df9c84a764"
   },
   {
-    "path": "docs/runtime_verification.json",
-    "bytes": 726,
-    "sha256": "92f2e360cae1d7e856277b663160d093a163e55fba78ca74e10f3faf8a7896bb"
-  },
-  {
     "path": "docs/VALIDATION.md",
     "bytes": 2010,
     "sha256": "5650add6891e135c3a36acc9dccda3dfbb2f505a4085014ec4d8b1a1d55add47"
   },
   {
-    "path": "LICENSE",
-    "bytes": 35149,
-    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-  },
-  {
-    "path": "README.md",
-    "bytes": 5611,
-    "sha256": "5798ea13a10229d02608bf4721689772f75eed8361e5de84f4a79700e7d82614"
+    "path": "docs/runtime_verification.json",
+    "bytes": 726,
+    "sha256": "92f2e360cae1d7e856277b663160d093a163e55fba78ca74e10f3faf8a7896bb"
   },
   {
     "path": "requirements-evaluation.txt",
@@ -973,6 +983,146 @@
     "path": "requirements-training.txt",
     "bytes": 116,
     "sha256": "0cd6ba2b1beb9a6ac4beefb16fb02ecf057daf845e9df6df39aa2349bd375fc3"
+  },
+  {
+    "path": "results/analyses/additional/distinct_graphs.csv",
+    "bytes": 7023,
+    "sha256": "c38af3871eb4ee8c4efe7a14dd478ad478afeea1d8b18a5aa7d8607013190f62"
+  },
+  {
+    "path": "results/analyses/additional/external.csv",
+    "bytes": 319,
+    "sha256": "2eeee87ae68f71e1c7032d98f8abcf4f78d51fcd2347a2c82b8a006ed5e86353"
+  },
+  {
+    "path": "results/analyses/additional/graph_classes.csv",
+    "bytes": 221427,
+    "sha256": "e19e46ea4a738f3e13b79fbd78a195e46d2b6ab6fa31d4bd09739477668b8ead"
+  },
+  {
+    "path": "results/analyses/additional/matched.csv",
+    "bytes": 9147,
+    "sha256": "433c334885a57da8b09c9cb39605dd60258818b07366228364fee6d1db67d791"
+  },
+  {
+    "path": "results/analyses/additional/pair_orders.csv",
+    "bytes": 99652,
+    "sha256": "3cbeab368c4807c23417371bab67a8adc5b60ba6bb0c0f98c3b4be151c15dabc"
+  },
+  {
+    "path": "results/analyses/additional/summary.json",
+    "bytes": 2688,
+    "sha256": "ecb0e66f165ee432e85f2a0547dcca32b413e4b06ecab201d8140baf20cb4805"
+  },
+  {
+    "path": "results/analyses/analysis/acceptance_summary.json",
+    "bytes": 822,
+    "sha256": "3b8b813104bdee8b7933918e2ebea3fddd906e772038bfa55e79dbeb9de70b45"
+  },
+  {
+    "path": "results/analyses/analysis/hierarchical_contrasts.csv",
+    "bytes": 19081,
+    "sha256": "3167bf13fa3069949af7cb220a2ffc726203bbc5b257afe434fc9655db33a750"
+  },
+  {
+    "path": "results/analyses/analysis/six_target_2x2_mean_std.csv",
+    "bytes": 6966,
+    "sha256": "bdd3b8c602e00f03a19a1dee2ae2c828ebab922c684dd3f8ff30120953f1a7f0"
+  },
+  {
+    "path": "results/analyses/analysis/six_target_2x2_raw.csv",
+    "bytes": 20010,
+    "sha256": "e4823a7082770b61c201918eb88cc1806fe94a12890518d48f3173bc1bdd3e3b"
+  },
+  {
+    "path": "results/analyses/graphcliff_common_index_sensitivity.csv",
+    "bytes": 5898,
+    "sha256": "640f5b0e4df97693a68be13e5c1e31bcc85292a7230bcd6836936fe3d9d3c00e"
+  },
+  {
+    "path": "results/analyses/graphcliff_common_index_sensitivity.json",
+    "bytes": 2061,
+    "sha256": "4f51b7643970a1ec60d88c548e82888ab3388618d1d53f14d6258722ddde8341"
+  },
+  {
+    "path": "results/analyses/k_cliff_subgroups.csv",
+    "bytes": 41739,
+    "sha256": "ecd3c8b9500e61722ef2fee5e1cc1b5b62aee0cdb31ac727aea37b3cc5cb25ca"
+  },
+  {
+    "path": "results/analyses/k_cliff_summary.csv",
+    "bytes": 7130,
+    "sha256": "3b9f280caa6cc7209b8c81a89f051299d693522e21c4060e89a7ef250b377daf"
+  },
+  {
+    "path": "results/analyses/matched_budgets.csv",
+    "bytes": 1534,
+    "sha256": "ed2f9c295ee8350849ccde7b3c05a1cdd05edf5edf8e58e0b5bc32ed772306b5"
+  },
+  {
+    "path": "results/analyses/recomputed_metrics.csv",
+    "bytes": 57377,
+    "sha256": "0a25e56ce621ee9710f3c22cb8f00cc7eaf48bac2690607e5db92a1e1219eac5"
+  },
+  {
+    "path": "results/analyses/scaffolds/coverage.csv",
+    "bytes": 282,
+    "sha256": "65c6d23976e57e39b5a6d84415ddff606e02865d51a868492daf8d2064499d22"
+  },
+  {
+    "path": "results/analyses/scaffolds/molecules_macro.csv",
+    "bytes": 355,
+    "sha256": "5c262c1e242577660c95de905b330b958268d6e1b6765268454132295075ad81"
+  },
+  {
+    "path": "results/analyses/scaffolds/molecules_seed.csv",
+    "bytes": 14023,
+    "sha256": "ccc7339defcde4616a0fd3b682ce0e7a57f90be3b0aa1851e3ae2252bf8ce143"
+  },
+  {
+    "path": "results/analyses/scaffolds/molecules_target.csv",
+    "bytes": 2892,
+    "sha256": "8542feefc044066ea18b4ebb3a7e9de70c8733226c2f7e4cbc142f8ba7a081b4"
+  },
+  {
+    "path": "results/analyses/scaffolds/pair_sensitivity.csv",
+    "bytes": 3144,
+    "sha256": "50b1fd4c6b47c011dc93ba9892d0a64e695b3e575ebe7a8b46c8926199e9df5f"
+  },
+  {
+    "path": "results/analyses/scaffolds/pairs_macro.csv",
+    "bytes": 717,
+    "sha256": "773e237adcb628af5f96d72d6ea6ac9c0b16619e94902c65dd781f7f2b81dd21"
+  },
+  {
+    "path": "results/analyses/scaffolds/pairs_seed.csv",
+    "bytes": 29609,
+    "sha256": "3407f4f39b74bc58fbdde29d9572c48e21b8b7b970f7766eb947cd54042e45fd"
+  },
+  {
+    "path": "results/analyses/scaffolds/pairs_target.csv",
+    "bytes": 6444,
+    "sha256": "08a46bb88a8844664c0636f046d1b6f091d730fd7d2c47ae8fa7a96cf0b033ee"
+  },
+  {
+    "path": "results/analyses/scaffolds/same_scaffold_pairs.csv",
+    "bytes": 272606,
+    "sha256": "a94a41294ce43a921ad1d0ac73dded11d3e081f42700051ea862e98a8173f3a8"
+  },
+  {
+    "path": "results/analyses/scaffolds/table2.csv",
+    "bytes": 1639,
+    "sha256": "8768079955a11d4c8845ada13bdcd7537bb899a963ca629a34e8ccfb0fccdd1e"
+  },
+  {
+    "path": "results/analyses/scaffolds/tableS6.csv",
+    "bytes": 1458,
+    "sha256": "23d6fdc5eae3a03aae5715bb9ba7441dcf855026bb4d060494e62f4a3c393c27"
+  },
+  {
+    "path": "results/analyses/verification.json",
+    "bytes": 790,
+    "sha256": "d9a0468cc3384f8c2528c2ffaeefcc1b71cea1903e4f30afc195d16bb54942c2"
   },
   {
     "path": "results/graphcliff_common_index_sensitivity.csv",
@@ -2155,6 +2305,11 @@
     "sha256": "4c0f172376392face145f9ae4cfbe3306feb01c615691ca03216f26c9792fc1e"
   },
   {
+    "path": "scripts/analyze_scaffolds.py",
+    "bytes": 8642,
+    "sha256": "4c9abbbde00564e9ce06307835e1ace8ee6f92b9315a9b21e711011f3a2e89b6"
+  },
+  {
     "path": "scripts/analyze_subgroups.py",
     "bytes": 2259,
     "sha256": "22a3a763a4ca19e8cda2857350273a81f60460ad86d7ec874765e1c4686a86bd"
@@ -2170,9 +2325,19 @@
     "sha256": "26146b0722c9d38f0f8be0c5e045796c8fe0c91e788382fdc55c88e30401925e"
   },
   {
+    "path": "scripts/export_scaffold_tables.py",
+    "bytes": 2310,
+    "sha256": "a0f0713878c41db5d3e7e36e8006f0426ef97d6c8d44bb6cb4f36a2352992ccf"
+  },
+  {
     "path": "scripts/fetch_upstream.py",
     "bytes": 2525,
     "sha256": "0fb18a4ca763f758927315df3c5abfb999ccaa3113e0648990348d826b79d4bb"
+  },
+  {
+    "path": "scripts/graph_identity.py",
+    "bytes": 3498,
+    "sha256": "6ddc945378b0c0ff2cb41395a1c05a605bcbe094241cb0c3705de3cd5c1b07ce"
   },
   {
     "path": "scripts/invariant_features.py",
@@ -2188,6 +2353,11 @@
     "path": "scripts/metric_functions.py",
     "bytes": 2535,
     "sha256": "31b9b6538e67265eadf611d3f26d12ae8f47cc2239d70f9d688005292d0f1e03"
+  },
+  {
+    "path": "scripts/paired_checks.py",
+    "bytes": 7339,
+    "sha256": "d1003401f599e9604db50e5cd12274eaaf13cdb6bbf553320b187211aeab1b1d"
   },
   {
     "path": "scripts/predict_acanet.py",
@@ -2240,6 +2410,11 @@
     "sha256": "587e2ac337f7ed0bfb65a2d09a00b68faf0db9f4b09c4ec3ed7bae387a3e9805"
   },
   {
+    "path": "scripts/verify_matched_exposure.py",
+    "bytes": 2185,
+    "sha256": "afd82ae926ce2fe58af7ece4e3040d960e3228125d837d9aa6c06f177ec70793"
+  },
+  {
     "path": "src/headless/Levenshtein.py",
     "bytes": 550,
     "sha256": "dc8a2067b43b43421ce10d994cd9efcd5d45fe65d95c4c5fc208d798d71e6464"
@@ -2258,10 +2433,5 @@
     "path": "src/headless/seaborn.py",
     "bytes": 269,
     "sha256": "3d8c9ded053204223f5509c337ddac91e191f7e1c41be361819ae28dc7f67a62"
-  },
-  {
-    "path": "THIRD_PARTY.md",
-    "bytes": 1613,
-    "sha256": "6bd3291af09dc94ec27363623bf8eab27c7656afe48e0c6a208e9143023c6ff3"
   }
 ]

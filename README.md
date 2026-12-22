@@ -24,6 +24,57 @@ include canonical/TTA errors, worst-form errors, orbit SD, cliff-pair activity
 differences, ranking accuracy, target-level contrasts and the training × TTA
 ablation. All methods and seeds, including unfavorable comparisons, are retained.
 
+## Evaluation data and analyses
+
+The repository ZIP contains all inputs and results needed for CPU evaluation.
+Extract it and run commands from the directory containing this README. The
+[reference calculations](results/analyses/) stay separate from new outputs in
+`recomputed/`. The [chemical examples](data/chemical_cases.json) record how
+molecules and pairs were selected. See the [data sources](THIRD_PARTY.md)
+for attribution and reuse terms.
+
+After running `python scripts/reproduce_results.py` as above, check exposure
+and evaluate predictions for the same compounds, pairs and seeds:
+
+```bash
+python scripts/verify_matched_exposure.py
+python scripts/paired_checks.py
+```
+
+The first check matches labels, row counts, molecular multiplicities and total
+optimizer updates for 40 paired runs. The second reads the supplied graph
+classes unless you have generated new ones in `recomputed/additional/`.
+[Paired results](results/analyses/additional/) include per-run metrics, changes
+in the order of fixed pairs and external error comparisons. The intersection
+of correct rankings after averaging is defined separately for each pair and seed.
+
+For scaffold weighting and ranking across all retained forms, install RDKit
+2025.09.1 in the evaluation environment:
+
+```bash
+python -m pip install rdkit==2025.9.1
+python scripts/analyze_scaffolds.py
+python scripts/export_scaffold_tables.py
+```
+
+The [scaffold results](results/analyses/scaffolds/) include coverage,
+target summaries and estimates with equal weights for pairs or targets.
+Only scaffold-specific calculations omit the four empty scaffolds.
+
+To regenerate graph classes, use a separate Python 3.10–3.13 environment with
+the RDKit version used for training. Run in the same extracted directory:
+
+```bash
+python -m pip install -r requirements-evaluation.txt rdkit==2026.3.5 networkx==3.4.2
+python scripts/graph_identity.py
+python scripts/paired_checks.py
+```
+
+Graph matches preserve all 39 atom and 10 bond features under atom reordering.
+Within each record, the first retained encoding of each distinct graph supplies
+its prediction. The sensitivity analysis includes only records with at least two
+graphs. It leaves the original fits and the primary scores unchanged.
+
 ## Retrain from the fixed inputs
 
 The recorded training environment uses Python 3.10 and the package versions in
